@@ -1,3 +1,4 @@
+# AI stocks vs Bitcoin: one line, one year out.
 # Entry: AI stocks benefit across scenarios, while Bitcoin depends on the good ones.
 from pathlib import Path
 
